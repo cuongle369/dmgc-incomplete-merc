@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.zip
+.env
+kaggle.json
+release_assets/
+runs/
+data/raw/
+predictions.json
+demo_predictions.json
+inputs/
+outputs/
